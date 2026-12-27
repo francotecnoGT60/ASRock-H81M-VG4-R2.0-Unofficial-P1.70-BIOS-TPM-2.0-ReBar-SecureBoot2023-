@@ -51,17 +51,29 @@ Instructions to flash :
 
 Requirements : a USB flash drive
 1 - Plug your USB flash drive
+
 2 - Run "rufus.exe" on utilities folder
+
 3 - On boot selection, select "freeDOS" image inside and click under on START
+
 4 - Drag "AFUDOS.exe" into the USB root folder
+
 5 - Drag BIOS file ("H8M4R2_1.70") into the USB root folder
+
 6 - Restart the PC and boot with the USB flash drive (F11 Key), be sure of being in CSM UEFI mode (disabled fast boot mode)
+
 7 - Once in Command Prompt, lets make a current BIOS dump, this only makes a copy of the BIOS region of the SPI chip (not Intel ME region). Write "afudos.exe /o dump.rom" on Command Line. This will create a .ROM file in the USB drive root
+
 8 - Lets flash the new BIOS, "afudos.exe H8M4R2_1.70 /P /B /N /GAN". if you get an error message about BIOS size mismatching, abort the flash process!!!
+
 9 - Once it finishes, do CTRL+ALT+DEL(Supr) key combination to restart the system
+
 10 - If ASRock logo appears, the new BIOS should be successfully flashed! Check BIOS version on UEFI Setup to confirm
+
 11 - Perform a CMOSCLR, changing physical jumper position for a few seconds, disconnecting RTC battery and pushing power buton for 30 seconds with any power source disconnected, to ensure a clean NVRAM.
+
 12 - Enjoy!
+
 
 if you need to back to your previous BIOS version, do the same steps but aiming to your dump file. e.g: "afudos.exe dump.rom /P /B /N /GAN"
 save your dump file carefully!
@@ -79,9 +91,13 @@ If you get TPM Attestation errors on game anticheats, be sure of updating the TP
 Special thanks to :
 
 xCuri0, for ReBarUEFI 
+
 roschank, for reBART
+
 LongSoft, for UEFITool
+
 SoniX, for UBU Tool
+
 
 
 Discord : FrancoTecno
