@@ -32,7 +32,6 @@ etc
 Bugs :
 - Wrong BIOS version reported in SMbiosdata (Windows System Information)
 - Wrong +12v sensor reading in Setup
-- ME re-flash option in PCH-FW menu causes bootloop (dont use it)
 - You tell me
 
 unknown bugs may appear since its a PORT of a BETA bios from another motherboard model, be aware of that. Anyway you can report them to try a workaround!
@@ -50,6 +49,7 @@ using an older microcode version like this one.
 Instructions to flash :
 
 Requirements : a USB flash drive
+
 1 - Plug your USB flash drive
 
 2 - Run "rufus.exe" on utilities folder
@@ -83,23 +83,30 @@ You can even use this BIOS file to directly flash your SPI NOR chip with an exte
 Post-flash :
 
 -You should be able to use a dTPM 2.0 module now, as a personal recommendation, use an INFINEON SLB9665 chip, but probably any ASRock TPM 2.0 18pin Module listed on aliexpress should work.
+
 If you get TPM Attestation errors on game anticheats, be sure of updating the TPM Firmware.
+
 -New Windows compilations signing its bootloader with newer CA 2023 certificate now should be able to boot with secure boot mode (Windows 11 25H2+).
+
 -to set up ReBar, you should run "ReBarState.exe" and select a BAR size, setting Rebar at the first time may be tedious, be sure of doing a NVRAM reset (CMOSCLR) before all and try first with lower BAR values like 512MB
+
 
 
 Special thanks to :
 
-xCuri0, for ReBarUEFI 
+[@xCuri0](https://github.com/xCuri0) , for ReBarUEFI 
 
-roschank, for reBART
+[@roschank](https://github.com/roschank) , for reBART
 
-LongSoft, for UEFITool
+[@Longsoft](https://github.com/longsoft) , for UEFITool
 
 SoniX, for UBU Tool
 
 
 
 Discord : FrancoTecno
+
 NotebookTalk : FrancoTecno
+
 Win-Raid forum : FrancoTecno
+
