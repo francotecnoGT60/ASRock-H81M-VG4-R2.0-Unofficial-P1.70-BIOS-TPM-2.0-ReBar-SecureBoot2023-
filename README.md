@@ -62,7 +62,7 @@ Requirements : a USB flash drive
 
 6 - Restart the PC and boot with the USB flash drive (F11 Key), be sure of being in CSM UEFI mode (disabled fast boot mode)
 
-7 - Once in Command Prompt, lets make a current BIOS dump, this only makes a copy of the BIOS region of the SPI chip (not Intel ME region). Write "afudos.exe /o dump.rom" on Command Line. This will create a .ROM file in the USB drive root
+7 - Once in Command Prompt, lets make a current BIOS dump, this only makes a copy of the BIOS region of the SPI chip (not Intel ME region). Write "afudos.exe dump.rom /o" on Command Line. This will create a .ROM file in the USB drive root
 
 8 - Lets flash the new BIOS, "afudos.exe H8M4R2_1.70 /P /B /N /GAN". if you get an error message about BIOS size mismatching, abort the flash process!!!
 
